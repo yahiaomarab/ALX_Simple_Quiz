@@ -6,8 +6,9 @@ Two vanilla JavaScript mini-apps: a quiz and a calculator.
 
 ## Features
 
-- Quiz app (`index.html`, `quiz.js`, `styles.css`)
-- Calculator (`calculator.html`, `calculator.js`, `calculator.css`)
+- Quiz (`index.html`, `quiz.js`, `styles.css`) — one question, instant right/wrong feedback, and a prompt if nothing is selected
+- Calculator (`calculator.html`, `calculator.js`, `calculator.css`) — add, subtract, multiply, divide, with a divide-by-zero guard
+- The two pages link to each other
 
 ## Tech Stack
 
@@ -18,7 +19,8 @@ Two vanilla JavaScript mini-apps: a quiz and a calculator.
 Open `index.html` in a browser, or serve the folder:
 
 ```bash
-npx serve .
+python3 -m http.server 8000
+# then open http://localhost:8000 (quiz) or /calculator.html
 ```
 
 ## Status
@@ -27,4 +29,4 @@ ALX exercise (2025).
 
 ---
 
-**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-169830284/)
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-019b70238/)

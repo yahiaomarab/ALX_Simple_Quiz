@@ -46,3 +46,12 @@ body {
     margin-top: 20px;
     font-size: 18px;
   }
+
+body { background: #f6f7f9; color: #1f2937; }
+#quiz-container { background: #fff; margin-top: 40px; }
+h1 { font-size: 1.5rem; margin-top: 0; }
+#feedback.feedback-correct { color: #166534; font-weight: 600; }
+#feedback.feedback-wrong { color: #b91c1c; font-weight: 600; }
+#feedback.feedback-warn { color: #92400e; font-weight: 600; }
+.alt-link { margin-top: 18px; }
+button:focus-visible, input:focus-visible, a:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }

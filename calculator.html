@@ -2,12 +2,16 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Simple Calculator</title>
     <link rel="stylesheet" href="calculator.css">
 </head>
 <body>
     <div id="calculator-container">
+        <h1>Simple Calculator</h1>
+        <label class="sr-only" for="number1">First number</label>
         <input type="number" id="number1" placeholder="Number 1">
+        <label class="sr-only" for="number2">Second number</label>
         <input type="number" id="number2" placeholder="Number 2">
 
         <button id="add">+</button>
@@ -15,7 +19,8 @@
         <button id="multiply">*</button>
         <button id="divide">/</button>
 
-        <div id="result">Result: <span id="calculation-result">0</span></div>
+        <div id="result" aria-live="polite">Result: <span id="calculation-result">0</span></div>
+        <p class="alt-link">Back to the <a href="index.html">quiz</a>.</p>
     </div>
     <script src="calculator.js"></script>
 </body>
